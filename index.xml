@@ -28,7 +28,14 @@
 &lt;p>Versio 5.11 sisältää myös korjaukset Debian Trixie -Linuxin käyttäjiä vaivanneeseen verkkoyhteysongelmaan ja ohjelman kaatumisiin NVIDIAn näytönohjaimilla varustetuilla Linux-koneilla.&lt;/p>
 &lt;p>Ohjelmiston uusi versio on ladattavissa Windowsille, Linuxille ja Macille osoitteesta &lt;a href="/lataa">kitsas.fi/lataa&lt;/a>.&lt;/p>
 &lt;p>Version tunnuskukka on atsalea.&lt;/p>
-&lt;img src="/img/versions/v511atsalea.png" class="img-responsive"/></description></item><item><title>Blog: Kirjeiden hinnat nousevat</title><link>/blog/2025/12/01/kirjeiden-hinnat-nousevat/</link><pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate><guid>/blog/2025/12/01/kirjeiden-hinnat-nousevat/</guid><description>
+&lt;img src="/img/versions/v511atsalea.png" class="img-responsive"/></description></item><item><title>Blog: Kitsas 5.12</title><link>/blog/2025/12/10/kitsas-5.12/</link><pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate><guid>/blog/2025/12/10/kitsas-5.12/</guid><description>
+&lt;p>Kitsas 5.12 tuo tuen 18 %:n yhteisön tuloverolle. Tuloveroprosentin voi nyt syöttää tuloverolaskelmaan. Oletuksena on kyseisen tilikauden mukainen tuloveroprosentti.&lt;/p>
+&lt;p>Käyttäjä voi nyt valita Kitsaan asetuksista käytetäänkö käyttöliittymässä vaaleaa vai tummaa teemaa.&lt;/p>
+&lt;p>Viivakoodien generointi on uusittu kokonaan. Tämä korjaa ongelman, jossa viivakoodit eivät tunnistuneet, koska niihin oli jäänyt aukko.&lt;/p>
+&lt;p>Versio 5.12 sisältää myös useita pienempiä korjauksia.&lt;/p>
+&lt;p>Ohjelmiston uusi versio on ladattavissa Windowsille, Linuxille ja Macille osoitteesta &lt;a href="/lataa">kitsas.fi/lataa&lt;/a>.&lt;/p>
+&lt;p>Version tunnuskukka on sinivalkoinen neilikkakimppu.&lt;/p>
+&lt;img src="/img/versions/v512kukkakimppu.png" class="img-responsive"/></description></item><item><title>Blog: Kirjeiden hinnat nousevat</title><link>/blog/2025/12/01/kirjeiden-hinnat-nousevat/</link><pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate><guid>/blog/2025/12/01/kirjeiden-hinnat-nousevat/</guid><description>
 &lt;h3 id="paperipostina-lähetettävien-laskujen-hinnat-nousevat-112026">Paperipostina lähetettävien laskujen hinnat nousevat 1.1.2026&lt;/h3>
 &lt;p>Postituspalveluiden tarjoajan nostaessa hintojaan, nousevat Kitsaan paperipostissa lähetettävien laskujen hinnat (silloin kun käytettävissä on verkkolaskutus Kitsaan hinnaston mukaisesti)&lt;/p>
 &lt;p>Hinnat nousevat 1.1.2026 alkaen lähetettävissä laskuissa&lt;/p>
@@ -747,41 +754,4 @@ Suoraan käynnistettävä AppImage-tiedosto. Vaatii esimerkiksi Ubuntu 18.04 tai
 &lt;/p>
 &lt;img src="https://ohjeet.kitsas.fi/webkitsas/tyolista.png" class="img-responsive"/>
 &lt;/p>
-&lt;img src="https://ohjeet.kitsas.fi/webkitsas/kierto.png" class="img-responsive"/></description></item><item><title>Blog: Kitsas 2.3</title><link>/blog/2021/02/16/kitsas-2.3/</link><pubDate>Tue, 16 Feb 2021 00:00:00 +0000</pubDate><guid>/blog/2021/02/16/kitsas-2.3/</guid><description>
-&lt;h1 id="kitsas-23">Kitsas 2.3&lt;/h1>
-&lt;p>Päivitystä suositellaan kaikille Kitsaan käyttäjille. Suosittelemme myös ohjelman päivittämisen jälkeen päivittämään tilikartat, jos ohjelma tarjoaa siihen mahdollisuutta.&lt;/p>
-&lt;p>Ohjelma on ladattavissa osoitteesta &lt;a href="https://kitsas.fi/lataa">kitsas.fi/lataa&lt;/a>.&lt;/p>
-&lt;h2 id="uusia-ominaisuuksia">Uusia ominaisuuksia&lt;/h2>
-&lt;h3 id="kirjanpitoaineiston-muodostamisen-valinnat">Kirjanpitoaineiston muodostamisen valinnat&lt;/h3>
-&lt;img src="/img/screenshots/aineistodlg.png" class="img-responsive"/>
-&lt;p>Kirjanpitoaineistoa muodostettaessa voit valita, mitä kaikkea aineistoon sisällytetään. Pääset myös säätämään tositteiden kuvanlaatua (parempi laatu tuottaa isomman tiedoston).&lt;/p>
-&lt;h3 id="tositekooste-sähköisistä-tositteista">Tositekooste sähköisistä tositteista&lt;/h3>
-&lt;img src="/img/screenshots/tositekooste.png" class="img-responsive"/>
-&lt;p>Kirjanpidosta voi tulostaa koosteen sähköisistä tositteista tietyltä aikaväliltä, kohdennukselta tai tililtä. Näin yhdistyksten on helppo poimia avustusselvitykseen kaikki tiettyä hanketta koskevat kuitit.&lt;/p>
-&lt;h3 id="poistetun-tositteen-palauttaminen">Poistetun tositteen palauttaminen&lt;/h3>
-&lt;img src="/img/screenshots/poistettuja.png" class="img-responsive"/>
-&lt;p>Ohjelmassa pääsee selaamaan myös poistettuja tositteita ja vahingossa poistetun tositteen voi palauttaa kirjanpitoon.&lt;/p>
-&lt;h3 id="huomiomerkin-asettaminen-tositteeseen">Huomiomerkin asettaminen tositteeseen&lt;/h3>
-&lt;img src="/img/screenshots/huomiomerkit.png" class="img-responsive"/>
-&lt;p>Tositteelle voi asettaa huomiomerkin muistuttamaan siitä, että tositteelle pitää vielä tehdä jotain. Selauksessa saa helposti poimittua kaikki huomiomerkillä merkityt tositteet.&lt;/p>
-&lt;h3 id="tositteiden-kommentointi-vain-pilvessä">Tositteiden kommentointi (vain pilvessä)&lt;/h3>
-&lt;img src="/img/screenshots/kommentti.png" class="img-responsive"/>
-&lt;p>Pilveen tallennettuihin tositteisiin voidaan lisätä kommentteja. Kommentin voi lisätä myös lukitulle tilikaudelle, jota ei muuten pääse muokkaamaan.&lt;/p>
-&lt;h3 id="mahdollisuus-kirjata-arvonlisävero-maksettava-arvonlisävero--tilin-kautta">Mahdollisuus kirjata arvonlisävero Maksettava arvonlisävero -tilin kautta&lt;/h3>
-&lt;p>Ohjelmaan on lisätty vaihtoehto, jossa arvonlisäveroilmoituksen yhteydessä alv kirjataan Maksettava arvonlisävero-tilille, josta käyttäjä kirjaa sen OmaVero-tilityksen yhteydessä verovelkojen tilille. Menetelmän avulla voi paremmin seuraa OmaVero-tilin saldoa kirjanpidossa.&lt;/p>
-&lt;h2 id="korjauksia-ohjelmaan">Korjauksia ohjelmaan&lt;/h2>
-&lt;ul>
-&lt;li>Tuloverojen kirjausdialogia on korjattu (Yle-vero)&lt;/li>
-&lt;li>Kitupiikistä tuominen toimii jälleen&lt;/li>
-&lt;li>Tiliotteen muokkaaminen säilyttää maksuperusteisen arvonlisäveron erityisviennit&lt;/li>
-&lt;li>Laskutuksessa marginaalimyynnin verotiedoissa kirjautuu myös oletusalv-prosentti&lt;/li>
-&lt;li>Alv-ilmoituksessa negatiivisten bruttokirjausten oikaisut näkyvät oikein&lt;/li>
-&lt;li>Alv:n alarajahuojennuksen kirjautuminen valitun alv-kirjaustavan mukaisesti&lt;/li>
-&lt;li>Y-tunnuksen muoto valvotaan tarkemmin&lt;/li>
-&lt;li>Maksumuistuksen lähettämisessä on korjattu tiliöintivirhe (koskee yhdistyskirjanpitoja)&lt;/li>
-&lt;/ul>
-&lt;p>Tarkemmat tiedot muutoksista löytyvät &lt;a href="https://github.com/artoh/kitupiikki/releases/tag/v2.3">julkaisun tiedoista GitHubista&lt;/a>&lt;/p>
-&lt;h2 id="palaute-tervetullutta">Palaute tervetullutta&lt;/h2>
-&lt;p>Otamme mielellämme palautetta vastaan osoitteessa &lt;a href="mailto:palaute@kitsas.fi">palaute@kitsas.fi&lt;/a>&lt;/p>
-&lt;img src="/img/versions/23esikko.png">
-&lt;p>Version 2.3 tunnuskukkana on esikko, kuva &lt;a href="https://pixabay.com/fi/users/8926-8926/?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=image&amp;amp;utm_content=1385960">8926&lt;/a> &lt;a href="https://pixabay.com/fi/?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=image&amp;amp;utm_content=1385960">Pixabaystä&lt;/a>&lt;/p></description></item></channel></rss>
+&lt;img src="https://ohjeet.kitsas.fi/webkitsas/kierto.png" class="img-responsive"/></description></item></channel></rss>
