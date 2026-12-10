@@ -1,6 +1,6 @@
 +++
 title = "Kitsas 5.12"
-date = "2025-12-10"
+date = "2026-12-10"
 description = "Valmiina 18 % yhteisöveroon"
 tags = []
 categories = ["julkaisu"]
