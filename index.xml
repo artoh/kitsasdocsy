@@ -15,7 +15,14 @@
 &lt;p>Arvonlisäveroilmoituksen voi tehdä Kitsaasta tuttuun tapaan sähköisesti suoraan verottajan järjestelmään. 24 ja 25,5 prosentin arvonlisäverot ilmoitetaan verottajan ohjeen mukaisesti yhtenä lukuna.&lt;/p>
 &lt;img src="/img/screenshots/alvilmo.png" class="img-responsive"/>
 &lt;p>&lt;strong>Muutokset vaativat Kitsaan työpöytäohjelmiston päivittämisen&lt;/strong>. Kitsaan versio 5.6 on &lt;a href="/lataa">nyt ladattavissa&lt;/a>&lt;/p>
-&lt;p>&lt;em>Päivitetty 7.8.2024&lt;/em>&lt;/p></description></item><item><title>Blog: Käyttökatko Kitsas Pro Maksuissa 15.4.</title><link>/blog/2026/04/10/k%C3%A4ytt%C3%B6katko-kitsas-pro-maksuissa-15.4./</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>/blog/2026/04/10/k%C3%A4ytt%C3%B6katko-kitsas-pro-maksuissa-15.4./</guid><description>
+&lt;p>&lt;em>Päivitetty 7.8.2024&lt;/em>&lt;/p></description></item><item><title>Blog: Kitsas 5.12</title><link>/blog/2026/12/10/kitsas-5.12/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/10/kitsas-5.12/</guid><description>
+&lt;p>Kitsas 5.12 tuo tuen 18 %:n yhteisön tuloverolle. Tuloveroprosentin voi nyt syöttää tuloverolaskelmaan. Oletuksena on kyseisen tilikauden mukainen tuloveroprosentti.&lt;/p>
+&lt;p>Käyttäjä voi nyt valita Kitsaan asetuksista käytetäänkö käyttöliittymässä vaaleaa vai tummaa teemaa.&lt;/p>
+&lt;p>Viivakoodien generointi on uusittu kokonaan. Tämä korjaa ongelman, jossa viivakoodit eivät tunnistuneet, koska niihin oli jäänyt aukko.&lt;/p>
+&lt;p>Versio 5.12 sisältää myös useita pienempiä korjauksia.&lt;/p>
+&lt;p>Ohjelmiston uusi versio on ladattavissa Windowsille, Linuxille ja Macille osoitteesta &lt;a href="/lataa">kitsas.fi/lataa&lt;/a>.&lt;/p>
+&lt;p>Version tunnuskukka on sinivalkoinen neilikkakimppu.&lt;/p>
+&lt;img src="/img/versions/v512kukkakimppu.png" class="img-responsive"/></description></item><item><title>Blog: Käyttökatko Kitsas Pro Maksuissa 15.4.</title><link>/blog/2026/04/10/k%C3%A4ytt%C3%B6katko-kitsas-pro-maksuissa-15.4./</link><pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate><guid>/blog/2026/04/10/k%C3%A4ytt%C3%B6katko-kitsas-pro-maksuissa-15.4./</guid><description>
 &lt;p>Kitsas Pro:n &lt;a href="/docs/lisaosat/maksuliikenne/">Maksuliikenteessä&lt;/a> on päivityksiä varten käyttökatko keskiviikkona 15.4.2026 noin kello 06.00 - 12.00.&lt;/p>
 &lt;p>Käyttökatko ei koske PSD2-pankkiyhteyttä vaan ainoastaan Kitsas Pro:ssa WebService-pankkiyhteyttä joka on käytössä alle 0,5 % kirjanpidoista.&lt;/p>
 &lt;p>Ennen käyttökatkoa pankkiin lähtetyt maksuaineistot ovat edelleen voimassa, mutta näistä maksuista ei saada maksupalautetta eli tietoa maksun suorittamisesta tai virheestä Kitsaaseen. Maksut tulevat toki näkyviin aikanaan tiliotteilla.&lt;/p>
@@ -28,14 +35,7 @@
 &lt;p>Versio 5.11 sisältää myös korjaukset Debian Trixie -Linuxin käyttäjiä vaivanneeseen verkkoyhteysongelmaan ja ohjelman kaatumisiin NVIDIAn näytönohjaimilla varustetuilla Linux-koneilla.&lt;/p>
 &lt;p>Ohjelmiston uusi versio on ladattavissa Windowsille, Linuxille ja Macille osoitteesta &lt;a href="/lataa">kitsas.fi/lataa&lt;/a>.&lt;/p>
 &lt;p>Version tunnuskukka on atsalea.&lt;/p>
-&lt;img src="/img/versions/v511atsalea.png" class="img-responsive"/></description></item><item><title>Blog: Kitsas 5.12</title><link>/blog/2025/12/10/kitsas-5.12/</link><pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate><guid>/blog/2025/12/10/kitsas-5.12/</guid><description>
-&lt;p>Kitsas 5.12 tuo tuen 18 %:n yhteisön tuloverolle. Tuloveroprosentin voi nyt syöttää tuloverolaskelmaan. Oletuksena on kyseisen tilikauden mukainen tuloveroprosentti.&lt;/p>
-&lt;p>Käyttäjä voi nyt valita Kitsaan asetuksista käytetäänkö käyttöliittymässä vaaleaa vai tummaa teemaa.&lt;/p>
-&lt;p>Viivakoodien generointi on uusittu kokonaan. Tämä korjaa ongelman, jossa viivakoodit eivät tunnistuneet, koska niihin oli jäänyt aukko.&lt;/p>
-&lt;p>Versio 5.12 sisältää myös useita pienempiä korjauksia.&lt;/p>
-&lt;p>Ohjelmiston uusi versio on ladattavissa Windowsille, Linuxille ja Macille osoitteesta &lt;a href="/lataa">kitsas.fi/lataa&lt;/a>.&lt;/p>
-&lt;p>Version tunnuskukka on sinivalkoinen neilikkakimppu.&lt;/p>
-&lt;img src="/img/versions/v512kukkakimppu.png" class="img-responsive"/></description></item><item><title>Blog: Kirjeiden hinnat nousevat</title><link>/blog/2025/12/01/kirjeiden-hinnat-nousevat/</link><pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate><guid>/blog/2025/12/01/kirjeiden-hinnat-nousevat/</guid><description>
+&lt;img src="/img/versions/v511atsalea.png" class="img-responsive"/></description></item><item><title>Blog: Kirjeiden hinnat nousevat</title><link>/blog/2025/12/01/kirjeiden-hinnat-nousevat/</link><pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate><guid>/blog/2025/12/01/kirjeiden-hinnat-nousevat/</guid><description>
 &lt;h3 id="paperipostina-lähetettävien-laskujen-hinnat-nousevat-112026">Paperipostina lähetettävien laskujen hinnat nousevat 1.1.2026&lt;/h3>
 &lt;p>Postituspalveluiden tarjoajan nostaessa hintojaan, nousevat Kitsaan paperipostissa lähetettävien laskujen hinnat (silloin kun käytettävissä on verkkolaskutus Kitsaan hinnaston mukaisesti)&lt;/p>
 &lt;p>Hinnat nousevat 1.1.2026 alkaen lähetettävissä laskuissa&lt;/p>
