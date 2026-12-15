@@ -55,7 +55,7 @@ Lataa Kitsas maksutta tietokoneellesi
         <h4>macOS 13.0 tai uudempi</h4>        
         <h4 class="variaatio" style="margin-top: 2ex;">Kitsas 5.12</h4>
         <p>
-          <a href="https://github.com/petriaarnio/kitupiikki/releases/download/mac-v5.12/Kitsas-5.12.dmg" class="btn btn-lg btn-primary latausnappi">
+          <a href="https://github.com/atfos-oy/kitupiikki/releases/download/v5.12-macos.1/Kitsas.dmg" class="btn btn-lg btn-primary latausnappi">
             <span class="fa fa-download"></span>&nbsp;Lataa</a>
         </p>                  
         <ol style="text-align: left;">
@@ -67,7 +67,7 @@ Lataa Kitsas maksutta tietokoneellesi
         <p align="left">Lisäksi ohjelman käyttö on ehkä vielä sallittava erikseen: <b>Järjestelmän asetukset > Suojaus ja yksityisyys > Yleinen: Apin "Kitsas" käynnistäminen estettiin > Avaa kuitenkin</b><br/>
         </p>
         <p>Macintosh-julkaisua ylläpitää Petri Aarnio</p>  
-        <p>Vanhemmilla macOS-versioilla toimivat Kitsaan vanhemmat versiot löydät <a href="https://github.com/petriaarnio/kitupiikki/releases">GitHub-reposition julkaisuista</a></p>          
+        <p>Vanhemmilla macOS-versioilla toimivat Kitsaan vanhemmat versiot löydät <a href="https://github.com/atfos-oy/kitupiikki/releases">GitHub-reposition julkaisuista</a></p>          
       </div>
     </div>
     <div class="tab-pane fade" id="pills-linux" role="tabpanel" aria-labelledby="pills-contact-tab" style="text-align: center;">
